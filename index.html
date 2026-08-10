@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a120b" />
+
+  <!-- Language preference: redirect if stored choice differs from this page -->
+  <script>
+    (function () {
+      try {
+        var pref = localStorage.getItem('adore-lang');
+        var here = document.documentElement.lang;
+        if (pref && pref !== here) {
+          if (pref === 'en' && here === 'ar') window.location.replace('en.html');
+          else if (pref === 'ar' && here === 'en') window.location.replace('index.html');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- ============================================================
+       عدّل بيانات META هذه عند اعتماد بيانات النشاط النهائية
+       ============================================================ -->
+  <title>أدور — مطعم ومقهى · الإسماعيلية، مصر</title>
+  <meta name="description" content="أدور مطعم ومقهى دافئ في الإسماعيلية يفتح حتى وقت متأخر، يقدّم تناولاً داخل المطعم، وخدمة عبر السيارة، وتوصيلاً بلا تلامس. مفضّل في الحي بتقييم 4.7/5 على جوجل." />
+  <meta name="keywords" content="أدور، مطعم، مقهى، الإسماعيلية، مطعم أفريقي، مصر، تناول داخلي، عبر السيارة، توصيل" />
+  <meta name="author" content="مطعم ومقهى أدور" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:site_name" content="مطعم ومقهى أدور" />
+  <meta property="og:title" content="أدور — مطعم ومقهى · الإسماعيلية، مصر" />
+  <meta property="og:description" content="مطعم ومقهى دافئ يفتح حتى وقت متأخر في الإسماعيلية. تناول داخلي، وخدمة عبر السيارة، وتوصيل بلا تلامس." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80&auto=format&fit=crop" />
+  <meta property="og:locale" content="ar_EG" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="أدور — مطعم ومقهى" />
+  <meta name="twitter:description" content="مطعم ومقهى دافئ يفتح حتى وقت متأخر في الإسماعيلية." />
+
+  <!-- Favicon (placeholder) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231a120b'/%3E%3Ctext x='50' y='66' font-family='Georgia, serif' font-size='58' fill='%23c19a4b' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: preconnect + load (Latin + Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700&family=El+Messiri:wght@400;500;600;700&display=swap" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- ============================================================
+       بيانات الهيكل الخاصة بالنشاط التجاري (JSON-LD)
+       عدّل القيم لتطابق بيانات النشاط النهائية.
+       ============================================================ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Adore",
+    "alternateName": "Adore Restaurant & Cafe",
+    "description": "مطعم ومقهى دافئ يفتح حتى وقت متأخر في الإسماعيلية، يقدّم تناولاً داخل المطعم وخدمة عبر السيارة وتوصيلاً بلا تلامس.",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80&auto=format&fit=crop",
+    "url": "",
+    "inLanguage": "ar",
+    "telephone": "+201200827080",
+    "priceRange": "EGP 200–400",
+    "servesCuisine": ["African", "Cafe"],
+    "acceptsReservations": "False",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Street Golf Club, Al Temsah",
+      "addressLocality": "Ismailia 1",
+      "addressRegion": "Ismailia Governorate",
+      "addressCountry": "EG"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "",
+      "longitude": ""
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "",
+        "closes": "01:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "reviewCount": "168",
+      "bestRating": "5",
+      "worstRating": "1"
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى الرئيسي</a>
+
+  <!-- =========================================================
+       HEADER / NAV
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="أدور — الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-name">Adore</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="التنقّل الرئيسي">
+        <ul>
+          <li><a href="#about">نبذة عنا</a></li>
+          <li><a href="#gallery">معرض الصور</a></li>
+          <li><a href="#menu">القائمة</a></li>
+          <li><a href="#why-visit">لماذا تزورنا</a></li>
+          <li><a href="#reviews">آراء العملاء</a></li>
+          <li><a href="#location">موقعنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-ghost btn-sm">تواصل</a>
+        <a href="en.html" class="btn btn-ghost btn-sm lang-switch" data-lang="en" hreflang="en" aria-label="Switch to English">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg>
+          <span>English</span>
+        </a>
+        <a href="tel:+201200827080" class="btn btn-primary btn-sm nav-call" aria-label="اتصل بأدور">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>
+          <span>0120 082 7080</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="فتح القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu drawer -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu-inner">
+
+        <div class="mobile-menu-status">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <strong>مفتوح الآن</strong>
+            <span>حتى 1:00 صباحاً · مطعم ومقهى</span>
+          </div>
+        </div>
+
+        <nav aria-label="تنقّل الجوال">
+          <ul>
+            <li><a href="#about">نبذة عنا</a></li>
+            <li><a href="#gallery">معرض الصور</a></li>
+            <li><a href="#menu">القائمة</a></li>
+            <li><a href="#why-visit">لماذا تزورنا</a></li>
+            <li><a href="#reviews">آراء العملاء</a></li>
+            <li><a href="#location">موقعنا</a></li>
+            <li><a href="#hours">ساعات العمل</a></li>
+            <li><a href="#contact">تواصل</a></li>
+          </ul>
+        </nav>
+
+        <div class="mobile-menu-actions">
+          <a href="en.html" class="mobile-action mobile-action-lang" data-lang="en">
+            <span class="mobile-action-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg>
+            </span>
+            <div>
+              <span class="mobile-action-label">اللغة</span>
+              <span class="mobile-action-value">English</span>
+            </div>
+          </a>
+          <a href="tel:+201200827080" class="mobile-action mobile-action-call">
+            <span class="mobile-action-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <div>
+              <span class="mobile-action-label">اتصل</span>
+              <span class="mobile-action-value">0120 082 7080</span>
+            </div>
+          </a>
+          <a href="https://wa.me/201200827080" class="mobile-action mobile-action-wa" target="_blank" rel="noopener">
+            <span class="mobile-action-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.6L2 22l4.5-1.5A11 11 0 1 0 20.5 3.5zm-8.4 17a9 9 0 0 1-4.6-1.3l-.3-.2-2.7.9.9-2.6-.2-.3A9 9 0 1 1 12.1 20.5zm5.1-6.6c-.3-.1-1.7-.8-1.9-.9-.3-.1-.4-.1-.6.1s-.7.9-.8 1c-.2.2-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.3 8.3 0 0 1-1.5-1.9c-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.8.4a3.2 3.2 0 0 0-1 2.3c0 1.4 1 2.7 1.1 2.9a10.2 10.2 0 0 0 4 3.5c1.6.6 2.2.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2 0-.1-.3-.2-.6-.4z"/></svg>
+            </span>
+            <div>
+              <span class="mobile-action-label">واتساب</span>
+              <span class="mobile-action-value">راسلنا</span>
+            </div>
+          </a>
+        </div>
+
+        <p class="mobile-menu-address">
+          شارع نادي الجولف، التمساح، الإسماعيلية 1
+        </p>
+
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- =========================================================
+         HERO
+         ========================================================= -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=80&auto=format&fit=crop"
+          alt=""
+          loading="eager"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">مطعم ومقهى · الإسماعيلية، مصر</p>
+        <h1 id="hero-title" class="hero-title">Adore</h1>
+        <p class="hero-tagline">
+          مطعم ومقهى دافئ في الحي، حيث يجتمع الطعام الشهي وساعات العمل المتأخرة
+          وخدمة ودودة.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary btn-lg">شاهد القائمة</a>
+          <a href="#contact" class="btn btn-outline-light btn-lg">تواصل معنا</a>
+        </div>
+        <div class="hero-meta" aria-label="معلومات سريعة">
+          <span class="hero-meta-item">
+            <span class="dot" aria-hidden="true"></span>
+            مفتوح حتى 1:00 صباحاً
+          </span>
+          <span class="hero-meta-item" aria-label="متوسط السعر للشخص">
+            200–400 جنيه للشخص
+          </span>
+          <span class="hero-meta-item" aria-label="تقييم جوجل">
+            ★ 4.7 / 5 · 168 تقييماً على جوجل
+          </span>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="مرر إلى القسم التالي">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         ABOUT
+         ========================================================= -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80&auto=format&fit=crop"
+            alt="داخل مطعم دافئ الإضاءة بطاولات مرتّبة"
+            loading="lazy"
+          />
+          <div class="about-media-badge" aria-hidden="true">
+            <span class="badge-num">4.7</span>
+            <span class="badge-label">جوجل<br/>التقييم</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="eyebrow">عن أدور</p>
+          <h2 id="about-title" class="section-title">مفضّل في الحي، يفتح حتى وقت متأخر.</h2>
+          <p class="lead">
+            أدور مطعم ومقهى متجذّر في قلب الإسماعيلية — مساحة هادئة للوجبات بلا عجلة،
+            واللقاءات المتأخرة من الليل، وقهوتك بعد العشاء التي لا تريد أن تنتهي.
+          </p>
+          <p>
+            سواء جلست معنا، أو مررت عبر نافذة السيارات، أو طلبت توصيلاً إلى بابك،
+            يضع فريقنا نفس الدفء في كل طبق وفي كل كوب.
+          </p>
+
+          <ul class="about-features" role="list">
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+              </span>
+              <div>
+                <h3>مقهى وقهوة</h3>
+                <p>مشروبات ساخنة محضّرة بعناية وأجواء مقهى هادئة.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3z"/></svg>
+              </span>
+              <div>
+                <h3>تناول داخل المطعم أو عبر السيارة</h3>
+                <p>اجلس معنا أو احصل على المفضّل لديك أثناء التجوال — بلا عجلة.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              </span>
+              <div>
+                <h3>توصيل بلا تلامس</h3>
+                <p>اطلب إلى بابك مع تسليم آمن بلا تلامس.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         GALLERY
+         ========================================================= -->
+    <section class="section section-alt gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">أطعمة ومشروبات</p>
+          <h2 id="gallery-title" class="section-title">لمحة من على الطاولة.</h2>
+          <p class="section-sub">
+            عيّنة صغيرة مما يُقدَّم في أدور — ستُضاف الصور النهائية عند اعتماد القائمة.
+          </p>
+        </div>
+
+        <div class="gallery-grid" role="list">
+          <figure class="gallery-item gallery-item-tall" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=80&auto=format&fit=crop"
+              alt="فنون اللاتيه في كوب سيراميك من الأعلى"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=900&q=80&auto=format&fit=crop"
+              alt="داخل مقهى عصري دافئ بطاولات خشبية"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=80&auto=format&fit=crop"
+              alt="صبّ القهوة في كوب زجاجي"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+          <figure class="gallery-item gallery-item-wide" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&q=80&auto=format&fit=crop"
+              alt="قطعة طعام مقدّمة حديثاً عن قرب"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&q=80&auto=format&fit=crop"
+              alt="طبق رئيسي دافئ وملوّن على صحن داكن"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=900&q=80&auto=format&fit=crop"
+              alt="كوب إسبريسو على طاولة خشبية بجانب حلويات"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+        </div>
+
+        <p class="gallery-note">
+          صور تجريبية لأغراض العرض. استبدلها بصور حقيقية للقائمة والمكان.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MENU
+         ========================================================= -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">القائمة</p>
+          <h2 id="menu-title" class="section-title">من المطبخ والبار.</h2>
+          <p class="section-sub">
+            نكهة مما يُقدَّم في أدور — أطباق صغيرة، وأطباق رئيسية مميّزة، وبرنامج
+            قهوة يستحق التأني.
+          </p>
+        </div>
+
+        <div class="menu-categories">
+
+          <div class="menu-category">
+            <header class="menu-category-head">
+              <h3>المقبلات الصغيرة</h3>
+              <span class="menu-category-rule" aria-hidden="true"></span>
+            </header>
+            <ul class="menu-list" role="list">
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>فول مدمس</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 65</span>
+                </div>
+                <p class="menu-desc">فول مطهو ببطء، زيت زيتون، ليمون، مع خبز ساخن.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>حمص وبيتا</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 75</span>
+                </div>
+                <p class="menu-desc">هريس حمص كريمي مع طحينة وبابريكا مدخّنة.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>سمبوسك</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 85</span>
+                </div>
+                <p class="menu-desc">عجينة مقرمشة محشوة بالعدس المتبل، مع ياغورت بالنعناع.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>بروشيتا</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 80</span>
+                </div>
+                <p class="menu-desc">خبز محمّص، طماطم، ريحان، ثوم.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-category">
+            <header class="menu-category-head">
+              <h3>الأطباق الرئيسية المميّزة</h3>
+              <span class="menu-category-rule" aria-hidden="true"></span>
+            </header>
+            <ul class="menu-list" role="list">
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>كفتة مشوية</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 195</span>
+                </div>
+                <p class="menu-desc">أسياخ لحم غنم مشوية على الفحم، أرز زعفران، سلطة المنزل.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>دجاج أدور</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 215</span>
+                </div>
+                <p class="menu-desc">صدر دجاج محمّر بالزبدة العشبية، خضروات محمصة.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>طبق أرز جولف</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 175</span>
+                </div>
+                <p class="menu-desc">أرز طماطم مدخّن، موز مقلي، دجاج متبل.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>باستا أرابياتا</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 165</span>
+                </div>
+                <p class="menu-desc">بيني، صلصة طماطم حارة، بارميزان، ريحان طازج.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-category">
+            <header class="menu-category-head">
+              <h3>القهوة والمشروبات الساخنة</h3>
+              <span class="menu-category-rule" aria-hidden="true"></span>
+            </header>
+            <ul class="menu-list" role="list">
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>إسبريسو</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 45</span>
+                </div>
+                <p class="menu-desc">جرعة واحدة، غنية وجريئة.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>كابتشينو</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 65</span>
+                </div>
+                <p class="menu-desc">إسبريسو، حليب مبخّر، رغوة ناعمة.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>لاتيه</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 70</span>
+                </div>
+                <p class="menu-desc">إسبريسو ناعم مع حليب مبخّر.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>موكا</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 75</span>
+                </div>
+                <p class="menu-desc">إسبريسو، شوكولاتة داكنة، حليب مبخّر، كريمة مخفوقة.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-category">
+            <header class="menu-category-head">
+              <h3>المشروبات الباردة والحلويات</h3>
+              <span class="menu-category-rule" aria-hidden="true"></span>
+            </header>
+            <ul class="menu-list" role="list">
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>ليموناضة طازجة</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 55</span>
+                </div>
+                <p class="menu-desc">ليمون معصور في المنزل، نعناع، ثلج مجروش.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>قهوة مثلّجة</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 70</span>
+                </div>
+                <p class="menu-desc">قهوة مخمّرة ببطء فوق الثلج.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>سموزي مانجو</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 65</span>
+                </div>
+                <p class="menu-desc">مانجو طازج، ياغورت، لمسة عسل.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>بقلاوة</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 85</span>
+                </div>
+                <p class="menu-desc">طبقات عجينة محشوة بالفستق، شربات عسلي.</p>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         WHY VISIT
+         ========================================================= -->
+    <section class="section section-alt why-visit" id="why-visit" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">لماذا تزورنا</p>
+          <h2 id="why-title" class="section-title">أسباب يعود من أجلها روادنا باستمرار.</h2>
+          <p class="section-sub">
+            بناءً على ما يخبرنا به العملاء — مؤكّد بتقييم 4.7/5 على جوجل من 168 تقييماً.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <h3>أجواء دافئة ومريحة</h3>
+            <p>قاعة طعام مصمّمة للمحادثات الطويلة، وعشاءات متأخرة، وقهوة بلا عجلة.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>موقع سهل الوصول</h3>
+            <p>على شارع نادي الجولف، التمساح — يسهل الوصول إليه في الإسماعيلية 1، مع خدمة عبر السيارة.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3>فريق ودود ومراعٍ</h3>
+            <p>فريق يتذكّر كيف تشرب قهوتك ويعتني بك من وصولك حتى آخر طلب.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </div>
+            <h3>مفتوح حتى وقت متأخر، كل ليلة</h3>
+            <p>نغلق في 1:00 صباحاً — لزبائن ما بعد العمل، ولعشاءات متأخرة، ومحبّي السهر.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         REVIEWS
+         ========================================================= -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">آراء العملاء</p>
+          <h2 id="reviews-title" class="section-title">ماذا يقول العملاء.</h2>
+
+          <div class="rating-summary" role="group" aria-label="ملخّص تقييم جوجل">
+            <div class="rating-stars" aria-hidden="true">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span class="half">★</span>
+            </div>
+            <p class="rating-score"><strong>4.7</strong> / 5 · بناءً على 168 تقييماً على جوجل</p>
+          </div>
+        </div>
+
+        <div class="review-grid">
+
+          <article class="review-card">
+            <div class="review-card-stars" aria-label="5 من 5">★★★★★</div>
+            <h3 class="review-card-title">طعام رائع، يستحق العودة.</h3>
+            <p class="review-card-body">
+              <strong>ملخّص لآراء العملاء:</strong>
+              يذكر الزوّار باستمرار جودة الطعام كنقطة بارزة — طازج، ومقدّم بعناية،
+              وموثوق للعودة إليه.
+            </p>
+            <p class="review-card-source">— لمحة من تقييمات جوجل</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card-stars" aria-label="5 من 5">★★★★★</div>
+            <h3 class="review-card-title">مكان ترحيبی بخدمة مراعية.</h3>
+            <p class="review-card-body">
+              <strong>ملخّص لآراء العملاء:</strong>
+              يصف كثير من المراجعين أدور بأنه ذو فريق ودود مراعٍ وأجواء مريحة —
+              مكان تشعر فيه بالعناية.
+            </p>
+            <p class="review-card-source">— لمحة من تقييمات جوجل</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card-stars" aria-label="5 من 5">★★★★★</div>
+            <h3 class="review-card-title">مريح ويستحق السعر.</h3>
+            <p class="review-card-body">
+              <strong>ملخّص لآراء العملاء:</strong>
+              يقدّر العملاء الموقع السهل، وسهولة خيارات عبر السيارة والتوصيل،
+              ويرون السعر عادلاً لما يُقدَّم.
+            </p>
+            <p class="review-card-source">— لمحة من تقييمات جوجل</p>
+          </article>
+        </div>
+
+        <p class="reviews-disclaimer">
+          البطاقات أعلاه ملخّصات لسمات متكررة من تقييمات جوجل المتاحة للعموم — ليست
+          اقتباسات مباشرة. استبدلها باقتباسات موثّقة (بإذن) عند التعاقد مع النشاط.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LOCATION
+         ========================================================= -->
+    <section class="section section-alt location" id="location" aria-labelledby="location-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">موقعنا</p>
+          <h2 id="location-title" class="section-title">أين تجد أدور.</h2>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-info">
+            <address>
+              <h3>مطعم ومقهى أدور</h3>
+              <p>
+                شارع نادي الجولف، التمساح،<br />
+                الإسماعيلية 1، محافظة الإسماعيلية،<br />
+                مصر
+              </p>
+            </address>
+
+            <ul class="location-list" role="list">
+              <li>
+                <span class="location-list-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                </span>
+                <div>
+                  <strong>مفتوح حتى 1:00 صباحاً</strong>
+                  <p>يومياً · تناول متأخر وخدمة مقهى.</p>
+                </div>
+              </li>
+              <li>
+                <span class="location-list-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <strong>وصول سهل</strong>
+                  <p>خدمة عبر السيارة متاحة · توصيل بلا تلامس في المنطقة.</p>
+                </div>
+              </li>
+              <li>
+                <span class="location-list-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <strong>الهاتف</strong>
+                  <p><a href="tel:+201200827080" class="link">0120 082 7080</a></p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="location-actions">
+              <a
+                class="btn btn-primary"
+                href="https://www.google.com/maps/dir/?api=1&destination=Street+Golf+Club+Al+Temsah+Ismailia+Egypt"
+                target="_blank" rel="noopener"
+              >احصل على الاتجاهات</a>
+              <a
+                class="btn btn-outline"
+                href="https://www.google.com/maps/search/?api=1&query=Street+Golf+Club+Al+Temsah+Ismailia+Egypt"
+                target="_blank" rel="noopener"
+              >عرض على خرائط جوجل</a>
+            </div>
+          </div>
+
+          <div class="location-map">
+            <iframe
+              title="خريطة توضح مطعم ومقهى أدور في الإسماعيلية"
+              src="https://maps.google.com/maps?q=Street+Golf+Club+Al+Temsah+Ismailia+Egypt&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HOURS
+         ========================================================= -->
+    <section class="section hours" id="hours" aria-labelledby="hours-title">
+      <div class="container hours-inner">
+        <div class="section-head">
+          <p class="eyebrow">ساعات العمل</p>
+          <h2 id="hours-title" class="section-title">متى نقدّم خدماتنا.</h2>
+          <p class="section-sub">
+            أدور مفتوح يومياً. <strong>يرجى تأكيد أوقات الفتح النهائية مع المطعم</strong>
+            قبل زيارتك.
+          </p>
+        </div>
+
+        <div class="hours-card" role="table" aria-label="ساعات العمل">
+          <div class="hours-row hours-row-head" role="row">
+            <div role="columnheader">اليوم</div>
+            <div role="columnheader">الساعات</div>
+          </div>
+          <div class="hours-row" role="row">
+            <div role="cell"><strong>الاثنين</strong></div>
+            <div role="cell">10:00 صباحاً – 1:00 صباحاً</div>
+          </div>
+          <div class="hours-row" role="row">
+            <div role="cell"><strong>الثلاثاء</strong></div>
+            <div role="cell">10:00 صباحاً – 1:00 صباحاً</div>
+          </div>
+          <div class="hours-row" role="row">
+            <div role="cell"><strong>الأربعاء</strong></div>
+            <div role="cell">10:00 صباحاً – 1:00 صباحاً</div>
+          </div>
+          <div class="hours-row" role="row">
+            <div role="cell"><strong>الخميس</strong></div>
+            <div role="cell">10:00 صباحاً – 1:00 صباحاً</div>
+          </div>
+          <div class="hours-row" role="row">
+            <div role="cell"><strong>الجمعة</strong></div>
+            <div role="cell">10:00 صباحاً – 1:00 صباحاً</div>
+          </div>
+          <div class="hours-row" role="row">
+            <div role="cell"><strong>السبت</strong></div>
+            <div role="cell">10:00 صباحاً – 1:00 صباحاً</div>
+          </div>
+          <div class="hours-row" role="row">
+            <div role="cell"><strong>الأحد</strong></div>
+            <div role="cell">10:00 صباحاً – 1:00 صباحاً</div>
+          </div>
+        </div>
+
+        <p class="hours-note">
+          <strong>ملاحظة:</strong> البيان المؤكّد الوحيد هو الإغلاق في 1:00 صباحاً.
+          تُؤكَّد أوقات الفتح مباشرة مع المطعم.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT
+         ========================================================= -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-text">
+            <p class="eyebrow eyebrow-light">تواصل معنا</p>
+            <h2 id="contact-title" class="section-title section-title-light">طاولة، أو طلب، أو سؤال على بُعد خطوة.</h2>
+            <p class="lead lead-light">
+              أسرع طريقة للوصول إلى أدور هي الهاتف أو واتساب. سواء أردت تأكيد طلب،
+              أو سؤالاً عن القائمة، أو معرفة أوقات العمل — نحن على بُعد نقرة.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="tel:+201200827080" class="contact-tile">
+              <span class="contact-tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>
+              </span>
+              <div>
+                <span class="contact-tile-label">اتصال</span>
+                <span class="contact-tile-value">0120 082 7080</span>
+              </div>
+            </a>
+
+            <a href="https://wa.me/201200827080?text=Hi%20Adore%2C%20I%27d%20like%20to%20ask%20about%20your%20menu." class="contact-tile" target="_blank" rel="noopener">
+              <span class="contact-tile-icon contact-tile-icon-wa" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M20.5 3.5A11 11 0 0 0 3.6 17.6L2 22l4.5-1.5A11 11 0 1 0 20.5 3.5zm-8.4 17a9 9 0 0 1-4.6-1.3l-.3-.2-2.7.9.9-2.6-.2-.3A9 9 0 1 1 12.1 20.5zm5.1-6.6c-.3-.1-1.7-.8-1.9-.9-.3-.1-.4-.1-.6.1s-.7.9-.8 1c-.2.2-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.3 8.3 0 0 1-1.5-1.9c-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.8.4a3.2 3.2 0 0 0-1 2.3c0 1.4 1 2.7 1.1 2.9a10.2 10.2 0 0 0 4 3.5c1.6.6 2.2.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2 0-.1-.3-.2-.6-.4z"/></svg>
+              </span>
+              <div>
+                <span class="contact-tile-label">واتساب</span>
+                <span class="contact-tile-value">راسلنا</span>
+              </div>
+            </a>
+
+            <a href="#location" class="contact-tile">
+              <span class="contact-tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 2a8 8 0 0 0-8 8c0 5.4 7 11.6 7.3 11.9a1 1 0 0 0 1.4 0c.3-.3 7.3-6.5 7.3-11.9a8 8 0 0 0-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+              </span>
+              <div>
+                <span class="contact-tile-label">زيارة</span>
+                <span class="contact-tile-value">تجدنا على الخريطة</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <div>
+          <p class="footer-name">Adore</p>
+          <p class="footer-tag">مطعم ومقهى · الإسماعيلية</p>
+        </div>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>زورنا</h4>
+          <address>
+            شارع نادي الجولف، التمساح،<br />
+            الإسماعيلية 1، محافظة الإسماعيلية،<br />
+            مصر
+          </address>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل</h4>
+          <p><a href="tel:+201200827080" class="link">0120 082 7080</a></p>
+          <p>
+            <a href="https://wa.me/201200827080" target="_blank" rel="noopener" class="link">
+              واتسابنا
+            </a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>استكشف</h4>
+          <ul role="list">
+            <li><a href="#about">نبذة عنا</a></li>
+            <li><a href="#menu">القائمة</a></li>
+            <li><a href="#gallery">معرض الصور</a></li>
+            <li><a href="#reviews">آراء العملاء</a></li>
+            <li><a href="#location">موقعنا</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-base">
+      <div class="container footer-base-inner">
+        <p>&copy; <span id="year">2026</span> مطعم ومقهى أدور. جميع الحقوق محفوظة.</p>
+        <p class="footer-demo-note">موقع عرض تجريبي — المحتوى لأغراض توضيحية.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
